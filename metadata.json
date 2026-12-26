@@ -1,0 +1,6 @@
+{
+  "name": "Bhagwan Jiveshwar",
+  "description": "॥ श्री जिव्हेश्वर भगवान नित्यसेवा ॥ पारंपारिक मराठी आरती आणि स्तुती पुस्तक - ऑफलाईन वाचन, बुकमार्क, अक्षर आकार आणि संपादन सुविधेसह.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
